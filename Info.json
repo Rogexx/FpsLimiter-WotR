@@ -1,9 +1,0 @@
-{
-  "Id": "FpsLimiter",
-  "DisplayName": "FPS Limiter",
-  "Author": "Rogexx",
-  "Version": "1.0.0",
-  "ManagerVersion": "0.23.0",
-  "AssemblyName": "FpsLimiter.dll",
-  "EntryMethod": "FpsLimiter.Main.Load"
-}
