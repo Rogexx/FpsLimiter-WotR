@@ -8,7 +8,9 @@ Press Ctrl+F10 in-game to adjust the limit.
 
 ## Build
 Requires the .NET SDK and the game installed.
-    dotnet build -c Release -p:Managed="<game folder>\Wrath_Data\Managed"
+
+dotnet build -c Release -p:Managed="<game folder>\Wrath_Data\Managed"
+
 Output: bin/Release/net48/FpsLimiter.dll
 
 ## License
