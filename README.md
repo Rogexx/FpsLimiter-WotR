@@ -37,25 +37,13 @@ Control your game's frame rate through a simple in-game configuration slider.
 Run the following command from the project directory:
 
 ```bash
-dotnet build -c Release -p:Managed="\Wrath_Data\Managed"
+dotnet build -c Release -p:Managed="<game folder>\Wrath_Data\Managed"
 ```
 
 The compiled DLL will be generated at:
 
 ```text
 bin/Release/net48/FpsLimiter.dll
-```
-
-## Project Structure
-
-```text
-FpsLimiter-WotR/
-├── Main.cs
-├── FpsLimiter.csproj
-├── Info.json
-├── README.md
-├── LICENSE
-└── .gitignore
 ```
 
 ## Releases
