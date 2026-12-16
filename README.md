@@ -19,7 +19,7 @@ Control your game's frame rate through a simple in-game configuration slider.
 
 ## Installation
 
-1. Download the latest `FpsLimiter.zip` from the [Releases](../../releases) page or https://www.nexusmods.com/pathfinderwrathoftherighteous/mods/1312
+1. Download the latest `FpsLimiter.zip` from the [Releases](../../releases) page or [Nexus Mods](https://www.nexusmods.com/pathfinderwrathoftherighteous/mods/1312)
 2. Open Unity Mod Manager.
 3. Navigate to the **Mods** tab.
 4. Drag and drop `FpsLimiter.zip` into the Mods tab.
